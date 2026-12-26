@@ -1,1 +1,41 @@
-# todo-mana-telechargements
+# Todo Mana
+
+Vos tâches, vos notes et vos pense-bêtes sur Windows. Gratuit, sans compte, et vos données restent sur votre ordinateur.
+
+## [Télécharger la dernière version](https://github.com/KasupNC/todo-mana-download/releases/latest)
+
+Sur la page qui s'ouvre, choisissez le fichier « Todo-Mana-Installation » qui se termine par **.exe** (environ 115 Mo). Les autres fichiers servent aux mises à jour : vous n'en avez pas besoin.
+
+Il faut Windows 10 ou 11, en 64 bits.
+
+## Installer
+
+1. Ouvrez le fichier téléchargé.
+2. Windows affiche « Windows a protégé votre ordinateur », car le programme n'est pas encore signé. Cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ». Faites-le seulement si le fichier vient de cette page.
+3. Choisissez pour qui installer Todo Mana. « Pour moi uniquement » suffit le plus souvent.
+
+**Windows bloque le fichier sans proposer de continuer ?** Le « Contrôle intelligent des applications » de Windows 11 est actif sur votre PC. Il refuse les programmes qui ne sont pas signés, sans exception possible. Nous vous déconseillons de couper cette protection seulement pour Todo Mana.
+
+## Ce que fait Todo Mana
+
+- Des tâches, avec étapes, échéance, rappel, répétition et fichiers joints.
+- Des listes et des groupes de listes, avec leur couleur, leur émoji ou leur fond d'écran.
+- Un tableau de bord, « Ma journée », « Important » et « Planifié ».
+- Des notes, et des pense-bêtes posés sur le bureau.
+- Une sauvegarde complète dans un fichier. Faites-en une de temps en temps : vos données sont seulement sur votre PC.
+
+N'enregistrez pas de mots de passe dans Todo Mana.
+
+## Mises à jour
+
+Todo Mana installe seul les nouvelles versions. Dans « Paramètres », vous pouvez choisir de le faire vous-même.
+
+## Une question ?
+
+Dans l'application, ouvrez « Support technique ». Vous y lirez aussi la réponse. Vous pouvez aussi écrire à [support@kasup.nc](mailto:support@kasup.nc). Le « Manuel d'utilisation » explique chaque page.
+
+## Confidentialité
+
+Lire [ce que Todo Mana garde, et où](CONFIDENTIALITE.md).
+
+Todo Mana est édité par l'équipe Kasup.nc.
