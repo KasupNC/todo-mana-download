@@ -1,0 +1,10 @@
+@font-face{font-family:Figtree;font-weight:300 900;font-display:swap;src:url(/polices/figtree.woff2) format("woff2")}
+@font-face{font-family:Kalam;font-weight:400;font-display:swap;src:url(/polices/kalam-400.woff2) format("woff2")}
+@font-face{font-family:Kalam;font-weight:700;font-display:swap;src:url(/polices/kalam-700.woff2) format("woff2")}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0}
+a:focus-visible{outline:3px solid #7A5CF0;outline-offset:3px;border-radius:6px}
+a.n:hover{text-decoration:underline!important}
+a.b:hover{box-shadow:0 0 0 3px rgba(122,92,240,.55)}
+.saut{position:absolute;left:12px;top:-60px;z-index:2;padding:10px 16px;border-radius:8px;background:#1E1A36;color:#FFFFFF;font:600 16px Figtree,"Segoe UI",system-ui,sans-serif}
+.saut:focus{top:12px}

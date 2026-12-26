@@ -1,0 +1,16 @@
+{
+  // Lu par Cloudflare à chaque envoi sur « main ». Le nom doit rester celui du projet dans Cloudflare.
+  "name": "todo-mana-site",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "todomana.kasup.nc", "custom_domain": true }],
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/telecharger"]
+  }
+}

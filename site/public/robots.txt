@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://todomana.kasup.nc/sitemap.xml
