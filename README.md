@@ -18,10 +18,12 @@ Il faut Windows 10 ou 11, en 64 bits.
 
 ## Ce que fait Todo Mana
 
-- Des tâches, avec étapes, échéance, rappel, répétition et fichiers joints.
+- Des tâches, avec étapes, échéance, rappel, répétition, catégories, criticité et fichiers joints.
 - Des listes et des groupes de listes, avec leur couleur, leur émoji ou leur fond d'écran.
 - Un tableau de bord, « Ma journée », « Important » et « Planifié ».
-- Des notes, et des pense-bêtes posés sur le bureau.
+- Des notes mises en forme, avec des liens et des fichiers, et des pense-bêtes posés sur le bureau.
+- L'import de vos données depuis Todoist, TickTick, Google Tasks, Google Keep, Trello ou un tableau CSV.
+- Un code à l'ouverture, facultatif, qui chiffre vos données sur ce PC.
 - Une sauvegarde complète dans un fichier. Faites-en une de temps en temps : vos données sont seulement sur votre PC.
 
 N'enregistrez pas de mots de passe dans Todo Mana.

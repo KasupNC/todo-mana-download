@@ -6,7 +6,15 @@ Ce que Todo Mana garde, où, et ce qui sort de votre ordinateur.
 
 Vos tâches, vos notes, vos pense-bêtes, vos fichiers joints et vos réglages sont enregistrés sur votre ordinateur, dans votre dossier utilisateur. Nous ne les recevons pas et nous ne pouvons pas les lire.
 
-Ces données ne sont pas chiffrées par Todo Mana : une personne qui utilise votre session Windows peut les ouvrir. N'y écrivez ni mot de passe, ni code de carte.
+Si vous choisissez un code à l'ouverture, Todo Mana chiffre vos tâches, vos notes, vos pense-bêtes et vos fichiers joints. Sans votre code ni votre code de secours, personne ne peut les lire, nous non plus. Si vous perdez les deux, ces données sont perdues.
+
+Sans code à l'ouverture, elles ne sont pas chiffrées : une personne qui utilise votre session Windows peut les ouvrir. Dans tous les cas, n'y écrivez ni mot de passe, ni code de carte.
+
+Les sauvegardes que vous enregistrez se lisent sans code, sauf si vous les protégez par un mot de passe.
+
+Si vous importez des données d'une autre application, les fichiers sont lus sur votre ordinateur et ne sont envoyés nulle part.
+
+À la désinstallation, vous choisissez de garder ou de supprimer vos données. Vos sauvegardes ne sont pas supprimées.
 
 ## Les mises à jour
 
@@ -26,4 +34,4 @@ Vous pouvez demander à voir, à corriger ou à faire effacer les messages que v
 
 ## Responsable
 
-Todo Mana est édité par l'équipe Kasup.nc. Page mise à jour le 26 décembre 2026.
+Todo Mana est édité par l'équipe Kasup.nc. Page mise à jour le 29 décembre 2026.
