@@ -8,6 +8,8 @@ Vos tâches, vos notes, vos pense-bêtes, vos fichiers joints et vos réglages s
 
 Si vous choisissez un code à l'ouverture, Todo Mana chiffre vos tâches, vos notes, vos pense-bêtes et vos fichiers joints. Sans votre code ni votre code de secours, personne ne peut les lire, nous non plus. Si vous perdez les deux, ces données sont perdues.
 
+Quand vous ouvrez un fichier joint dans un autre programme, Todo Mana en fait une copie non chiffrée, car ce programme doit pouvoir la lire. Elle est effacée quand vous quittez Todo Mana, ou à son prochain démarrage si un programme l'utilise encore.
+
 Sans code à l'ouverture, elles ne sont pas chiffrées : une personne qui utilise votre session Windows peut les ouvrir. Dans tous les cas, n'y écrivez ni mot de passe, ni code de carte.
 
 Les sauvegardes que vous enregistrez se lisent sans code, sauf si vous les protégez par un mot de passe.
@@ -22,9 +24,11 @@ Todo Mana demande à GitHub, où l'application est déposée, s'il existe une no
 
 ## Le support technique
 
-Si vous nous écrivez depuis l'application, nous recevons votre message, la partie de l'application concernée, l'appareil et la version de Todo Mana. Votre adresse e-mail est facultative et sert seulement à vous répondre.
+Si vous nous écrivez depuis l'application, nous recevons ce que vous remplissez : votre message, son type, la partie de l'application concernée, l'appareil et, pour une amélioration, son importance pour vous. Nous recevons aussi la version de Todo Mana. Votre adresse e-mail est facultative et sert seulement à vous répondre.
 
 Pour éviter les envois en masse, nous gardons aussi une empreinte de votre adresse Internet, et non l'adresse elle-même. Cette empreinte change chaque jour.
+
+Après votre premier message, Todo Mana demande nos réponses à Supabase à chaque démarrage, puis toutes les heures. Supabase voit alors votre adresse Internet. Si vous ne nous avez jamais écrit, Todo Mana ne contacte pas Supabase.
 
 Ces messages sont enregistrés chez Supabase, à Paris. Ils sont effacés 12 mois après le dernier message de l'échange. Si nous supprimons un échange avant, un avis vous le dit dans l'application.
 

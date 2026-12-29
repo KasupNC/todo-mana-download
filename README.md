@@ -4,7 +4,7 @@ Vos tâches, vos notes et vos pense-bêtes sur Windows. Gratuit, sans compte, et
 
 ## [Télécharger la dernière version](https://github.com/KasupNC/todo-mana-download/releases/latest)
 
-Sur la page qui s'ouvre, choisissez le fichier « Todo-Mana-Installation » qui se termine par **.exe** (environ 108 Mo). Les autres fichiers servent aux mises à jour : vous n'en avez pas besoin.
+Sur la page qui s'ouvre, choisissez le fichier « Todo-Mana-Installation » qui se termine par **.exe** (environ 109 Mo). Les autres fichiers servent aux mises à jour : vous n'en avez pas besoin.
 
 Il faut Windows 10 ou 11, en 64 bits.
 
