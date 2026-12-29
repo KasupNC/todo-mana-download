@@ -8,7 +8,9 @@ Vos tâches, vos notes, vos pense-bêtes, vos fichiers joints et vos réglages s
 
 Si vous choisissez un code à l'ouverture, Todo Mana chiffre vos tâches, vos notes, vos pense-bêtes et vos fichiers joints. Sans votre code ni votre code de secours, personne ne peut les lire, nous non plus. Si vous perdez les deux, ces données sont perdues.
 
-Quand vous ouvrez un fichier joint dans un autre programme, Todo Mana en fait une copie non chiffrée, car ce programme doit pouvoir la lire. Elle est effacée quand vous quittez Todo Mana, ou à son prochain démarrage si un programme l'utilise encore.
+Il y a une exception : un fichier joint que vous ouvrez dans un autre programme. Par exemple, un PDF joint à une tâche est chiffré dans Todo Mana, mais votre lecteur PDF ne sait pas lire un fichier chiffré. Quand vous l'ouvrez, Todo Mana crée donc une copie normale de ce PDF. Tant que cette copie existe, une personne qui utilise votre session Windows peut la lire.
+
+Cette copie est effacée quand vous quittez Todo Mana. Fermer la fenêtre ne suffit pas, car l'application reste ouverte près de l'horloge : faites un clic droit sur son icône, puis « Quitter ». Si un autre programme utilise encore la copie, elle est effacée au démarrage suivant de Todo Mana.
 
 Sans code à l'ouverture, elles ne sont pas chiffrées : une personne qui utilise votre session Windows peut les ouvrir. Dans tous les cas, n'y écrivez ni mot de passe, ni code de carte.
 
