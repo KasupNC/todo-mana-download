@@ -18,7 +18,7 @@ Il faut Windows 10 ou 11, en 64 bits.
 
 ## Ce que fait Todo Mana
 
-- Des tâches, avec étapes, échéance, rappel, répétition, catégories, criticité et fichiers joints.
+- Des tâches, avec étapes, échéance, rappel, répétition au rythme de votre choix, catégories, criticité et fichiers joints.
 - Des listes et des groupes de listes, avec leur couleur, leur émoji ou leur fond d'écran.
 - Un tableau de bord, « Ma journée », « Important » et « Planifié ».
 - Des notes mises en forme, avec des liens et des fichiers, et des pense-bêtes posés sur le bureau.

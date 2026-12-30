@@ -30,6 +30,8 @@ Si vous nous écrivez depuis l'application, nous recevons ce que vous remplissez
 
 Pour éviter les envois en masse, nous gardons aussi une empreinte de votre adresse Internet, et non l'adresse elle-même. Cette empreinte change chaque jour.
 
+Pour écarter les robots, un captcha de Cloudflare est validé automatiquement quand vous envoyez un message ou une réponse. Todo Mana ouvre pour cela une page de notre site, le plus souvent sans la montrer. Cloudflare reçoit alors votre adresse Internet et des informations techniques sur votre appareil, mais pas votre message. Il lui arrive de vous demander de cocher une case. Rien n'est envoyé à Cloudflare tant que vous ne nous écrivez pas.
+
 Après votre premier message, Todo Mana demande nos réponses à Supabase à chaque démarrage, puis toutes les heures. Supabase voit alors votre adresse Internet. Si vous ne nous avez jamais écrit, Todo Mana ne contacte pas Supabase.
 
 Ces messages sont enregistrés chez Supabase, à Paris. Ils sont effacés 12 mois après le dernier message de l'échange. Si nous supprimons un échange avant, un avis vous le dit dans l'application.
@@ -40,4 +42,4 @@ Vous pouvez demander à voir, à corriger ou à faire effacer les messages que v
 
 ## Responsable
 
-Todo Mana est édité par l'équipe Kasup.nc. Page mise à jour le 29 décembre 2026.
+Todo Mana est édité par l'équipe Kasup.nc. Page mise à jour le 30 décembre 2026.
