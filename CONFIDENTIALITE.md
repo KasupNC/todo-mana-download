@@ -24,6 +24,8 @@ Si vous importez des données d'une autre application, les fichiers sont lus sur
 
 Todo Mana demande à GitHub, où l'application est déposée, s'il existe une nouvelle version. GitHub voit alors votre adresse Internet, comme pour la visite de n'importe quel site. Rien de ce que vous écrivez n'est envoyé.
 
+GitHub compte les téléchargements et les recherches de mise à jour. Il nous donne seulement des totaux par version, sans dire qui télécharge.
+
 ## Le support technique
 
 Si vous nous écrivez depuis l'application, nous recevons ce que vous remplissez : votre message, son type, la partie de l'application concernée, l'appareil et, pour une amélioration, son importance pour vous. Nous recevons aussi la version de Todo Mana. Votre adresse e-mail est facultative et sert seulement à vous répondre.
@@ -36,9 +38,13 @@ Après votre premier message, Todo Mana demande nos réponses à Supabase à cha
 
 Ces messages sont enregistrés chez Supabase, à Paris. Ils sont effacés 12 mois après le dernier message de l'échange. Si nous supprimons un échange avant, un avis vous le dit dans l'application.
 
+Nous comptons les messages reçus par mois et par version, ainsi que notre délai de réponse, pour savoir quoi améliorer. Ces totaux n'utilisent ni votre texte, ni votre adresse e-mail, ni l'empreinte de votre adresse Internet.
+
 ## Vos droits
 
 Vous pouvez demander à voir, à corriger ou à faire effacer les messages que vous nous avez envoyés. Écrivez-nous depuis le « Support technique » de l'application, ou à [support@kasup.nc](mailto:support@kasup.nc). Vous pouvez aussi vous adresser à la CNIL.
+
+Nous faisons ces totaux pour améliorer Todo Mana : c'est notre intérêt légitime. Vous pouvez vous y opposer en nous écrivant.
 
 ## Responsable
 
