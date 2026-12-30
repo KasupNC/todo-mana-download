@@ -1,5 +1,7 @@
 # Confidentialité
 
+[English](https://todomana.kasup.nc/en/privacy) · [Español](https://todomana.kasup.nc/es/privacidad)
+
 Ce que Todo Mana garde, où, et ce qui sort de votre ordinateur.
 
 ## Sur votre ordinateur
@@ -12,7 +14,7 @@ Il y a une exception : un fichier joint que vous ouvrez dans un autre programme.
 
 Cette copie est effacée quand vous quittez Todo Mana. Fermer la fenêtre ne suffit pas, car l'application reste ouverte près de l'horloge : faites un clic droit sur son icône, puis « Quitter ». Si un autre programme utilise encore la copie, elle est effacée au démarrage suivant de Todo Mana.
 
-Sans code à l'ouverture, elles ne sont pas chiffrées : une personne qui utilise votre session Windows peut les ouvrir. Dans tous les cas, n'y écrivez ni mot de passe, ni code de carte.
+Sans code à l'ouverture, vos données ne sont pas chiffrées : une personne qui utilise votre session Windows peut les ouvrir. Dans tous les cas, n'écrivez dans Todo Mana ni mot de passe, ni code de carte.
 
 Les sauvegardes que vous enregistrez se lisent sans code, sauf si vous les protégez par un mot de passe.
 
@@ -42,9 +44,9 @@ Nous comptons les messages reçus par mois et par version, ainsi que notre déla
 
 ## Vos droits
 
-Vous pouvez demander à voir, à corriger ou à faire effacer les messages que vous nous avez envoyés. Écrivez-nous depuis le « Support technique » de l'application, ou à [support@kasup.nc](mailto:support@kasup.nc). Vous pouvez aussi vous adresser à la CNIL.
+Vous pouvez demander à voir, à corriger ou à faire effacer les messages que vous nous avez envoyés. Écrivez-nous depuis le « Support technique » de l'application, ou à [support@kasup.nc](mailto:support@kasup.nc). Vous pouvez aussi vous adresser à la CNIL, ou à l'autorité de votre pays.
 
-Nous faisons ces totaux pour améliorer Todo Mana : c'est notre intérêt légitime. Vous pouvez vous y opposer en nous écrivant.
+Nous calculons les totaux cités dans cette page pour améliorer Todo Mana : c'est notre intérêt légitime. Vous pouvez vous y opposer en nous écrivant.
 
 ## Responsable
 
