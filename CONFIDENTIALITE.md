@@ -12,7 +12,7 @@ Si vous choisissez un code à l'ouverture, Todo Mana chiffre vos tâches, vos no
 
 Il y a une exception : un fichier joint que vous ouvrez dans un autre programme. Par exemple, un PDF joint à une tâche est chiffré dans Todo Mana, mais votre lecteur PDF ne sait pas lire un fichier chiffré. Quand vous l'ouvrez, Todo Mana crée donc une copie normale de ce PDF. Tant que cette copie existe, une personne qui utilise votre session Windows peut la lire.
 
-Cette copie est effacée quand vous quittez Todo Mana. Fermer la fenêtre ou verrouiller Todo Mana ne suffit pas, car l'application reste ouverte près de l'horloge : faites un clic droit sur son icône, puis « Quitter ». Si un autre programme utilise encore la copie, ou si vous éteignez le PC sans quitter Todo Mana, elle est effacée à la prochaine ouverture de Todo Mana, après votre code.
+Cette copie est effacée quand Todo Mana se verrouille, quand vous le quittez et quand vous éteignez Windows. Les changements que vous avez enregistrés dans le fichier sont repris avant. Si un autre programme utilise encore la copie, elle est effacée dès qu'il la libère, ou à la prochaine ouverture de Todo Mana. C'est aussi le cas après une coupure de courant. Si vous avez choisi de ne pas verrouiller Todo Mana à la fermeture de sa fenêtre, fermer la fenêtre n'efface pas la copie : cliquez sur le cadenas, sur vos initiales, ou quittez Todo Mana.
 
 Sans code à l'ouverture, vos données ne sont pas chiffrées : une personne qui utilise votre session Windows peut les ouvrir. Dans tous les cas, n'écrivez dans Todo Mana ni mot de passe, ni code de carte.
 

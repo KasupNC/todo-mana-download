@@ -24,6 +24,7 @@ Il faut Windows 10 ou 11, en 64 bits.
 - Des tâches, avec étapes, échéance, rappel, répétition au rythme de votre choix, catégories, criticité et fichiers joints.
 - Des listes et des groupes de listes, avec leur couleur, leur émoji ou leur fond d'écran.
 - Un tableau de bord, « Ma journée », « Important » et « Planifié ».
+- Un calendrier par jour, par semaine ou par mois, où chaque tâche peut avoir un début, une durée et une fin.
 - Des notes mises en forme, avec des liens et des fichiers, et des pense-bêtes posés sur le bureau.
 - L'import de vos données depuis Todoist, TickTick, Google Tasks, Google Keep, Trello ou un tableau CSV.
 - Un code à l'ouverture, facultatif, qui chiffre vos données sur ce PC.
