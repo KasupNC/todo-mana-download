@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fond">#EEECF4</color>
+    <color name="logo_fond">#FBFAFD</color>
+    <!-- Le logo, avec les couleurs de src/coeur/identite.ts. Celles de la version d'essai sont dans src/essai/res. -->
+    <color name="logo_feuille">#FFD94A</color>
+    <color name="logo_pli">#D9A900</color>
+    <color name="logo_coche">#1E1A36</color>
+</resources>

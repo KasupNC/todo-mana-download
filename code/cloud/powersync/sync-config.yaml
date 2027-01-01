@@ -1,0 +1,17 @@
+# Règles de synchronisation de Todo Mana, à coller dans PowerSync (menu « Sync Streams »).
+# Chaque appareil reçoit seulement les lignes de la personne connectée.
+config:
+  edition: 3
+
+streams:
+  mes_donnees:
+    auto_subscribe: true
+    queries:
+      - SELECT * FROM list_groups WHERE user_id = auth.user_id()
+      - SELECT * FROM lists WHERE user_id = auth.user_id()
+      - SELECT * FROM tasks WHERE user_id = auth.user_id()
+      - SELECT * FROM steps WHERE user_id = auth.user_id()
+      - SELECT * FROM notes WHERE user_id = auth.user_id()
+      - SELECT * FROM pins WHERE user_id = auth.user_id()
+      - SELECT * FROM files WHERE user_id = auth.user_id()
+      - SELECT * FROM categories WHERE user_id = auth.user_id()

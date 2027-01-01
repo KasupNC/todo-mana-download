@@ -1,0 +1,12 @@
+LIBRARY FAKEAD32.DLL
+EXPORTS
+  OpenServiceW = ADVAPI32.OpenServiceW
+  QueryServiceStatus = ADVAPI32.QueryServiceStatus
+  CloseServiceHandle = ADVAPI32.CloseServiceHandle
+  OpenProcessToken = ADVAPI32.OpenProcessToken
+  OpenSCManagerW = ADVAPI32.OpenSCManagerW
+  GetUserNameW = ADVAPI32.GetUserNameW
+  AdjustTokenPrivileges = ADVAPI32.AdjustTokenPrivileges
+  LookupPrivilegeValueW = ADVAPI32.LookupPrivilegeValueW
+  EqualSid = ADVAPI32.EqualSid
+  GetTokenInformation = GetTokenInformationX@20

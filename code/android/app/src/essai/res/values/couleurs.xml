@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Logo violet de la version d'essai : src/coeur/identite.ts. -->
+    <color name="logo_feuille">#8F6BF2</color>
+    <color name="logo_pli">#5B3BC4</color>
+    <color name="logo_coche">#FFFFFF</color>
+</resources>

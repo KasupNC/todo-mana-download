@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Les widgets des deux versions ne se confondent pas dans la liste d'Android. -->
+    <string name="widget_pense_bete_nom">Pense-bête (essai)</string>
+    <string name="widget_journee_nom">Ma journée (essai)</string>
+</resources>

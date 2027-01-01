@@ -1,0 +1,2 @@
+const RAW: [string, string][] = [['Quotidien', '🛒 🏠 🧹 🧺 🔧 🔨 💡 🔑 🪑 🛏️ 🚿 📦 🎁 🛍️ 💊 👕'], ['Travail et études', '💼 📚 📝 📅 📌 📎 ✏️ 📁 💻 🖨️ 📞 ✉️ 🎓 📊 ⏰ 🧮'], ['Loisirs', '🎮 🎵 🎸 🎨 📷 🎬 🎲 🧩 ⚽ 🏀 🎾 🏊 🚴 🧘 🎣 🎭'], ['Nature', '🌱 🌸 🌻 🌳 🌵 🍁 🐶 🐱 🐦 🐟 🌊 ⛰️ ☀️ 🌙 ⭐ 🔥'], ['Repas', '🍎 🍌 🥑 🥕 🍞 🧀 🍕 🍜 🍰 ☕ 🍷 🥗 🍳 🍓 🍪 🍫'], ['Voyages', '✈️ 🚗 🚲 🚆 ⛵ 🧳 🗺️ 🏖️ 🏕️ 🥾 🏰 🏨 🚌 ⛽ 🧭 🎡'], ['Symboles', '❤️ ✅ ❗ 💰 🏆 🎯 🚀 💬 👪 👶 👍 😀 😎 🤔 🎉 🔔']];
+export const EMOJIS = RAW.map(([name, l]) => ({ name, items: l.split(' ') }));

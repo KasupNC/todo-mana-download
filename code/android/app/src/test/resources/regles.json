@@ -1,0 +1,3921 @@
+{
+ "today": "2026-12-26",
+ "minute": "2026-12-26T14:30",
+ "now": "heure locale",
+ "state": {
+  "list_groups": {},
+  "lists": {
+   "l1": {
+    "id": "l1",
+    "name": "Courses",
+    "color": "menthe",
+    "emoji": "🛒",
+    "group_id": null,
+    "background": null,
+    "position": 2,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "l2": {
+    "id": "l2",
+    "name": "À lire",
+    "color": null,
+    "emoji": "",
+    "group_id": null,
+    "background": null,
+    "position": 1,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   }
+  },
+  "tasks": {
+   "t1": {
+    "id": "t1",
+    "list_id": "l1",
+    "title": "Pain",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": "2026-12-26",
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": null,
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 3,
+    "created_at": "2026-12-03T00:00:00.000Z",
+    "updated_at": "2026-12-03T00:00:00.000Z"
+   },
+   "t2": {
+    "id": "t2",
+    "list_id": "l1",
+    "title": "Citrons",
+    "done": false,
+    "done_at": null,
+    "star": true,
+    "my_day": "2026-12-26",
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": null,
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 3,
+    "created_at": "2026-12-02T00:00:00.000Z",
+    "updated_at": "2026-12-02T00:00:00.000Z"
+   },
+   "t3": {
+    "id": "t3",
+    "list_id": "l1",
+    "title": "Riz",
+    "done": true,
+    "done_at": "2026-12-26T01:00:00.000Z",
+    "star": false,
+    "my_day": "2026-12-26",
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": null,
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 1,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "t4": {
+    "id": "t4",
+    "list_id": "tasks",
+    "title": "Sel",
+    "done": true,
+    "done_at": "2026-12-26T02:00:00.000Z",
+    "star": false,
+    "my_day": "2026-12-26",
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": null,
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 1.5,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "r1": {
+    "id": "r1",
+    "list_id": "tasks",
+    "title": "Loyer",
+    "done": false,
+    "done_at": null,
+    "star": true,
+    "my_day": "2026-12-26",
+    "due": "2026-10-31",
+    "start_at": null,
+    "end_at": null,
+    "reminder": "2026-10-30T18:15",
+    "repeat": "mois",
+    "repeat_day": 31,
+    "note": "Virement",
+    "level": "haute",
+    "categories": "c1",
+    "position": 9,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "r2": {
+    "id": "r2",
+    "list_id": "l2",
+    "title": "Arroser",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": "2026-12-26T14:29",
+    "repeat": "ouvres",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 10,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "r3": {
+    "id": "r3",
+    "list_id": "l2",
+    "title": "Plus tard",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": "2026-12-26T14:31",
+    "repeat": null,
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 11,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "r4": {
+    "id": "r4",
+    "list_id": "l2",
+    "title": "Revient",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": "2026-12-26T14:00",
+    "repeat": null,
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 12,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "r5": {
+    "id": "r5",
+    "list_id": "l2",
+    "title": "Déjà montré",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": "2026-12-26T13:00",
+    "repeat": null,
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 13,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "r6": {
+    "id": "r6",
+    "list_id": "l2",
+    "title": "Terminé",
+    "done": true,
+    "done_at": "2026-12-26T14:30:00.000Z",
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": "2026-12-26T13:00",
+    "repeat": null,
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 14,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "b0": {
+    "id": "b0",
+    "list_id": "l2",
+    "title": "Plantes",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": "2026-12-26T18:00",
+    "repeat": "jours:3,6",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 15,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "b1": {
+    "id": "b1",
+    "list_id": "l2",
+    "title": "Poubelles",
+    "done": true,
+    "done_at": "2026-12-24T03:00:00.000Z",
+    "star": false,
+    "my_day": "2026-12-24",
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": "2026-12-19T07:00",
+    "repeat": "jours:6",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 16,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "b2": {
+    "id": "b2",
+    "list_id": "l2",
+    "title": "Journal",
+    "done": true,
+    "done_at": "2026-12-20T03:00:00.000Z",
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": "2026-12-20T21:00",
+    "repeat": "jour",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 17,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "b3": {
+    "id": "b3",
+    "list_id": "l2",
+    "title": "Compteur",
+    "done": true,
+    "done_at": "2026-12-20T03:00:00.000Z",
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": "mois",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 18,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "b4": {
+    "id": "b4",
+    "list_id": "l2",
+    "title": "Futur",
+    "done": true,
+    "done_at": "2026-12-20T03:00:00.000Z",
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": "siècle",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 19,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "b5": {
+    "id": "b5",
+    "list_id": "l2",
+    "title": "Avec échéance",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": "2026-12-24",
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": "jours:1,4",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 20,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "d1": {
+    "id": "d1",
+    "list_id": "l2",
+    "title": "Marché",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": "2026-12-24",
+    "start_at": "2026-12-24T09:00",
+    "end_at": "2026-12-24T10:30",
+    "reminder": "2026-12-24T08:30",
+    "repeat": "semaine;n=2;jours=1,4;fois=3",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 21,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "d2": {
+    "id": "d2",
+    "list_id": "l2",
+    "title": "Dernière",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": "2026-12-26",
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": "mois;fois=1",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 22,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "d3": {
+    "id": "d3",
+    "list_id": "l2",
+    "title": "Vendredi",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": "2026-12-29",
+    "start_at": "2026-12-28",
+    "end_at": "2026-12-29",
+    "reminder": null,
+    "repeat": "mois;le=-1,5;prevu=2026-12-25",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 23,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "d4": {
+    "id": "d4",
+    "list_id": "l2",
+    "title": "Filtre",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": "2026-11-30",
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": "mois;n=3;fini",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 24,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "d5": {
+    "id": "d5",
+    "list_id": "l2",
+    "title": "Finie",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": "2026-12-24",
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": "jour;fin=2026-12-25",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 25,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "d6": {
+    "id": "d6",
+    "list_id": "l2",
+    "title": "Nuit",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": "2026-12-31",
+    "start_at": "2026-12-31T22:00",
+    "end_at": "2027-01-01T00:00",
+    "reminder": null,
+    "repeat": "an",
+    "repeat_day": 31,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 26,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "e1": {
+    "id": "e1",
+    "list_id": "l2",
+    "title": "Compteur",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": "mois",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 27,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "e2": {
+    "id": "e2",
+    "list_id": "l2",
+    "title": "Anniversaire",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": "an",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 28,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "e3": {
+    "id": "e3",
+    "list_id": "l2",
+    "title": "Vitres",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": "jours:2,4",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 29,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "e4": {
+    "id": "e4",
+    "list_id": "l2",
+    "title": "Loyer",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": "mois",
+    "repeat_day": 31,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 30,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "e5": {
+    "id": "e5",
+    "list_id": "l2",
+    "title": "Premier mardi",
+    "done": false,
+    "done_at": null,
+    "star": false,
+    "my_day": null,
+    "due": null,
+    "start_at": null,
+    "end_at": null,
+    "reminder": null,
+    "repeat": "mois;le=1,2",
+    "repeat_day": null,
+    "note": "",
+    "level": null,
+    "categories": "",
+    "position": 31,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   }
+  },
+  "steps": {
+   "s3": {
+    "id": "s3",
+    "task_id": "b1",
+    "text": "Verre",
+    "done": true,
+    "categories": "",
+    "position": 1,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "s4": {
+    "id": "s4",
+    "task_id": "b1",
+    "text": "Papier",
+    "done": false,
+    "categories": "",
+    "position": 2,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "s2": {
+    "id": "s2",
+    "task_id": "r1",
+    "text": "Vérifier",
+    "done": true,
+    "categories": "",
+    "position": 2,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "s1": {
+    "id": "s1",
+    "task_id": "r1",
+    "text": "Ouvrir la banque",
+    "done": false,
+    "categories": "c1,c2",
+    "position": 1,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   }
+  },
+  "categories": {
+   "c1": {
+    "id": "c1",
+    "name": "Maison",
+    "color": "#3DAA6D",
+    "position": 1,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "c2": {
+    "id": "c2",
+    "name": "Banque",
+    "color": "#2F6FDE",
+    "position": 2,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   }
+  },
+  "notes": {
+   "n1": {
+    "id": "n1",
+    "title": "Curry",
+    "body": "Oignon, ail.\nTomates.",
+    "rich": "",
+    "position": 1,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   }
+  },
+  "pins": {
+   "p1": {
+    "id": "p1",
+    "kind": "list",
+    "ref": "l1",
+    "title": "",
+    "text": "",
+    "color": "#93DDBB",
+    "position": 1,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "p2": {
+    "id": "p2",
+    "kind": "task",
+    "ref": "r1",
+    "title": "",
+    "text": "",
+    "color": "#2F6FDE",
+    "position": 2,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "p3": {
+    "id": "p3",
+    "kind": "task",
+    "ref": "t1",
+    "title": "",
+    "text": "",
+    "color": "#FFD94A",
+    "position": 3,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "p4": {
+    "id": "p4",
+    "kind": "note",
+    "ref": "n1",
+    "title": "",
+    "text": "",
+    "color": "#C9B6F5",
+    "position": 4,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "p5": {
+    "id": "p5",
+    "kind": "text",
+    "ref": null,
+    "title": "Clés",
+    "text": "Sous le pot",
+    "color": "#123456",
+    "position": 5,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "p6": {
+    "id": "p6",
+    "kind": "task",
+    "ref": "zz",
+    "title": "",
+    "text": "",
+    "color": "#FFD94A",
+    "position": 6,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "p7": {
+    "id": "p7",
+    "kind": "list",
+    "ref": "tasks",
+    "title": "",
+    "text": "",
+    "color": "#FFD94A",
+    "position": 7,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   }
+  },
+  "files": {
+   "f1": {
+    "id": "f1",
+    "kind": "attachment",
+    "task_id": "r1",
+    "name": "bail.pdf",
+    "mime": "",
+    "size": 12,
+    "tone": null,
+    "place": "",
+    "position": 1,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   },
+   "f2": {
+    "id": "f2",
+    "kind": "image",
+    "task_id": null,
+    "name": "fond.jpg",
+    "mime": "",
+    "size": 12,
+    "tone": null,
+    "place": "",
+    "position": 2,
+    "created_at": "2026-12-01T00:00:00.000Z",
+    "updated_at": "2026-12-01T00:00:00.000Z"
+   }
+  },
+  "pin_windows": {},
+  "settings": {},
+  "reminded": {
+   "r4": {
+    "id": "r4",
+    "at": "2026-12-26T14:00"
+   },
+   "r5": {
+    "id": "r5",
+    "at": "2026-12-26T13:00"
+   }
+  },
+  "alarms": {
+   "r4": {
+    "id": "r4",
+    "every": 5,
+    "next": "2026-12-26T14:30"
+   },
+   "r1": {
+    "id": "r1",
+    "every": 60,
+    "next": null
+   },
+   "r5": {
+    "id": "r5",
+    "every": 0,
+    "next": null
+   }
+  },
+  "feedback": {},
+  "feedback_replies": {},
+  "bin": {}
+ },
+ "toggle": {
+  "t1": [
+   {
+    "table": "tasks",
+    "id": "t1",
+    "set": {
+     "done": true,
+     "done_at": "maintenant",
+     "repeat": null,
+     "repeat_day": null
+    }
+   }
+  ],
+  "t3": [
+   {
+    "table": "tasks",
+    "id": "t3",
+    "set": {
+     "done": false,
+     "done_at": null
+    }
+   }
+  ],
+  "r1": [
+   {
+    "table": "tasks",
+    "id": "r1",
+    "set": {
+     "done": true,
+     "done_at": "maintenant",
+     "repeat": null,
+     "repeat_day": null
+    }
+   },
+   {
+    "table": "tasks",
+    "id": "neuf1",
+    "set": {
+     "list_id": "tasks",
+     "title": "Loyer",
+     "done": false,
+     "done_at": null,
+     "star": true,
+     "my_day": null,
+     "due": "2026-12-31",
+     "start_at": null,
+     "end_at": null,
+     "reminder": "2026-12-30T18:15",
+     "repeat": "mois",
+     "repeat_day": 31,
+     "note": "Virement",
+     "level": "haute",
+     "categories": "c1",
+     "position": 9
+    }
+   },
+   {
+    "table": "steps",
+    "id": "neuf2",
+    "set": {
+     "task_id": "neuf1",
+     "text": "Ouvrir la banque",
+     "done": false,
+     "categories": "c1,c2",
+     "position": 1
+    }
+   },
+   {
+    "table": "steps",
+    "id": "neuf3",
+    "set": {
+     "task_id": "neuf1",
+     "text": "Vérifier",
+     "done": false,
+     "categories": "",
+     "position": 2
+    }
+   },
+   {
+    "table": "pins",
+    "id": "p2",
+    "set": {
+     "ref": "neuf1"
+    }
+   },
+   {
+    "table": "files",
+    "id": "f1",
+    "set": {
+     "task_id": "neuf1"
+    }
+   },
+   {
+    "table": "alarms",
+    "id": "neuf1",
+    "set": {
+     "every": 60,
+     "next": null
+    }
+   }
+  ],
+  "r2": [
+   {
+    "table": "tasks",
+    "id": "r2",
+    "set": {
+     "done": true,
+     "done_at": "maintenant"
+    }
+   }
+  ],
+  "b0": [
+   {
+    "table": "tasks",
+    "id": "b0",
+    "set": {
+     "done": true,
+     "done_at": "maintenant"
+    }
+   }
+  ],
+  "b5": [
+   {
+    "table": "tasks",
+    "id": "b5",
+    "set": {
+     "done": true,
+     "done_at": "maintenant",
+     "repeat": null,
+     "repeat_day": null
+    }
+   },
+   {
+    "table": "tasks",
+    "id": "neuf1",
+    "set": {
+     "list_id": "l2",
+     "title": "Avec échéance",
+     "done": false,
+     "done_at": null,
+     "star": false,
+     "my_day": null,
+     "due": "2026-12-28",
+     "start_at": null,
+     "end_at": null,
+     "reminder": null,
+     "repeat": "jours:1,4",
+     "repeat_day": 24,
+     "note": "",
+     "level": null,
+     "categories": "",
+     "position": 20
+    }
+   }
+  ],
+  "d1": [
+   {
+    "table": "tasks",
+    "id": "d1",
+    "set": {
+     "done": true,
+     "done_at": "maintenant",
+     "repeat": null,
+     "repeat_day": null
+    }
+   },
+   {
+    "table": "tasks",
+    "id": "neuf1",
+    "set": {
+     "list_id": "l2",
+     "title": "Marché",
+     "done": false,
+     "done_at": null,
+     "star": false,
+     "my_day": null,
+     "due": "2027-01-04",
+     "start_at": "2027-01-04T09:00",
+     "end_at": "2027-01-04T10:30",
+     "reminder": "2027-01-04T08:30",
+     "repeat": "semaine;n=2;jours=1,4;fois=2",
+     "repeat_day": 24,
+     "note": "",
+     "level": null,
+     "categories": "",
+     "position": 21
+    }
+   }
+  ],
+  "d2": [
+   {
+    "table": "tasks",
+    "id": "d2",
+    "set": {
+     "done": true,
+     "done_at": "maintenant",
+     "repeat": null,
+     "repeat_day": null
+    }
+   }
+  ],
+  "d3": [
+   {
+    "table": "tasks",
+    "id": "d3",
+    "set": {
+     "done": true,
+     "done_at": "maintenant",
+     "repeat": null,
+     "repeat_day": null
+    }
+   },
+   {
+    "table": "tasks",
+    "id": "neuf1",
+    "set": {
+     "list_id": "l2",
+     "title": "Vendredi",
+     "done": false,
+     "done_at": null,
+     "star": false,
+     "my_day": null,
+     "due": "2027-01-29",
+     "start_at": "2027-01-28",
+     "end_at": "2027-01-29",
+     "reminder": null,
+     "repeat": "mois;le=-1,5",
+     "repeat_day": 25,
+     "note": "",
+     "level": null,
+     "categories": "",
+     "position": 23
+    }
+   }
+  ],
+  "d4": [
+   {
+    "table": "tasks",
+    "id": "d4",
+    "set": {
+     "done": true,
+     "done_at": "maintenant",
+     "repeat": null,
+     "repeat_day": null
+    }
+   },
+   {
+    "table": "tasks",
+    "id": "neuf1",
+    "set": {
+     "list_id": "l2",
+     "title": "Filtre",
+     "done": false,
+     "done_at": null,
+     "star": false,
+     "my_day": null,
+     "due": "2027-03-26",
+     "start_at": null,
+     "end_at": null,
+     "reminder": null,
+     "repeat": "mois;n=3;fini",
+     "repeat_day": 30,
+     "note": "",
+     "level": null,
+     "categories": "",
+     "position": 24
+    }
+   }
+  ],
+  "d5": [
+   {
+    "table": "tasks",
+    "id": "d5",
+    "set": {
+     "done": true,
+     "done_at": "maintenant",
+     "repeat": null,
+     "repeat_day": null
+    }
+   }
+  ],
+  "d6": [
+   {
+    "table": "tasks",
+    "id": "d6",
+    "set": {
+     "done": true,
+     "done_at": "maintenant",
+     "repeat": null,
+     "repeat_day": null
+    }
+   },
+   {
+    "table": "tasks",
+    "id": "neuf1",
+    "set": {
+     "list_id": "l2",
+     "title": "Nuit",
+     "done": false,
+     "done_at": null,
+     "star": false,
+     "my_day": null,
+     "due": "2027-12-31",
+     "start_at": "2027-12-31T22:00",
+     "end_at": "2028-01-01T00:00",
+     "reminder": null,
+     "repeat": "an",
+     "repeat_day": 31,
+     "note": "",
+     "level": null,
+     "categories": "",
+     "position": 26
+    }
+   }
+  ],
+  "absente": []
+ },
+ "due": [
+  [
+   "2026-12-26T12:59",
+   [
+    "r1",
+    "d1"
+   ]
+  ],
+  [
+   "2026-12-26T14:28",
+   [
+    "r1",
+    "d1"
+   ]
+  ],
+  [
+   "2026-12-26T14:29",
+   [
+    "r1",
+    "r2",
+    "d1"
+   ]
+  ],
+  [
+   "2026-12-26T14:30",
+   [
+    "r1",
+    "r2",
+    "r4",
+    "d1"
+   ]
+  ],
+  [
+   "2026-12-26T14:31",
+   [
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "d1"
+   ]
+  ]
+ ],
+ "rang": {
+  "r1": [
+   {
+    "table": "reminded",
+    "id": "r1",
+    "set": {
+     "at": "2026-10-30T18:15"
+    }
+   },
+   {
+    "table": "alarms",
+    "id": "r1",
+    "set": {
+     "next": "2026-12-26T15:30"
+    }
+   }
+  ],
+  "r2": [
+   {
+    "table": "reminded",
+    "id": "r2",
+    "set": {
+     "at": "2026-12-26T14:29"
+    }
+   }
+  ],
+  "r4": [
+   {
+    "table": "reminded",
+    "id": "r4",
+    "set": {
+     "at": "2026-12-26T14:00"
+    }
+   },
+   {
+    "table": "alarms",
+    "id": "r4",
+    "set": {
+     "next": "2026-12-26T14:35"
+    }
+   }
+  ],
+  "r5": [
+   {
+    "table": "reminded",
+    "id": "r5",
+    "set": {
+     "at": "2026-12-26T13:00"
+    }
+   },
+   {
+    "table": "alarms",
+    "id": "r5",
+    "set": {
+     "next": null
+    }
+   }
+  ]
+ },
+ "again": [
+  {
+   "table": "alarms",
+   "id": "r4",
+   "set": {
+    "next": "2026-12-26T15:15"
+   }
+  }
+ ],
+ "stop": {
+  "r1": [],
+  "r4": [
+   {
+    "table": "alarms",
+    "id": "r4",
+    "set": {
+     "next": null
+    }
+   }
+  ],
+  "r2": []
+ },
+ "comeBack": [
+  [
+   "2026-12-24",
+   [
+    {
+     "table": "tasks",
+     "id": "b2",
+     "set": {
+      "done": false,
+      "done_at": null,
+      "my_day": null,
+      "reminder": "2026-12-24T21:00"
+     }
+    }
+   ]
+  ],
+  [
+   "2026-12-26",
+   [
+    {
+     "table": "tasks",
+     "id": "b1",
+     "set": {
+      "done": false,
+      "done_at": null,
+      "my_day": null,
+      "reminder": "2026-12-26T07:00"
+     }
+    },
+    {
+     "table": "steps",
+     "id": "s3",
+     "set": {
+      "done": false
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "b2",
+     "set": {
+      "done": false,
+      "done_at": null,
+      "my_day": null,
+      "reminder": "2026-12-26T21:00"
+     }
+    }
+   ]
+  ],
+  [
+   "2027-01-01",
+   [
+    {
+     "table": "tasks",
+     "id": "b1",
+     "set": {
+      "done": false,
+      "done_at": null,
+      "my_day": null,
+      "reminder": "2026-12-26T07:00"
+     }
+    },
+    {
+     "table": "steps",
+     "id": "s3",
+     "set": {
+      "done": false
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "b2",
+     "set": {
+      "done": false,
+      "done_at": null,
+      "my_day": null,
+      "reminder": "2027-01-01T21:00"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "b3",
+     "set": {
+      "done": false,
+      "done_at": null,
+      "my_day": null
+     }
+    }
+   ]
+  ]
+ ],
+ "dated": [
+  [
+   "2026-12-26",
+   [
+    {
+     "table": "tasks",
+     "id": "r2",
+     "set": {
+      "repeat": "ouvres",
+      "repeat_day": null,
+      "due": "2026-12-28"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "b0",
+     "set": {
+      "repeat": "jours:3,6",
+      "repeat_day": null,
+      "due": "2026-12-26"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "e1",
+     "set": {
+      "repeat": "mois",
+      "repeat_day": 1,
+      "due": "2027-01-01"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "e2",
+     "set": {
+      "repeat": "an",
+      "repeat_day": 1,
+      "due": "2027-01-01"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "e3",
+     "set": {
+      "repeat": "jours:2,4",
+      "repeat_day": null,
+      "due": "2026-12-29"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "e4",
+     "set": {
+      "repeat": "mois",
+      "repeat_day": 31,
+      "due": "2026-12-31"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "e5",
+     "set": {
+      "repeat": "mois;le=1,2",
+      "repeat_day": 5,
+      "due": "2027-01-05"
+     }
+    }
+   ]
+  ],
+  [
+   "2027-01-01",
+   [
+    {
+     "table": "tasks",
+     "id": "r2",
+     "set": {
+      "repeat": "ouvres",
+      "repeat_day": null,
+      "due": "2027-01-01"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "b0",
+     "set": {
+      "repeat": "jours:3,6",
+      "repeat_day": null,
+      "due": "2027-01-02"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "e1",
+     "set": {
+      "repeat": "mois",
+      "repeat_day": 1,
+      "due": "2027-01-01"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "e2",
+     "set": {
+      "repeat": "an",
+      "repeat_day": 1,
+      "due": "2027-01-01"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "e3",
+     "set": {
+      "repeat": "jours:2,4",
+      "repeat_day": null,
+      "due": "2027-01-05"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "e4",
+     "set": {
+      "repeat": "mois",
+      "repeat_day": 31,
+      "due": "2027-01-31"
+     }
+    },
+    {
+     "table": "tasks",
+     "id": "e5",
+     "set": {
+      "repeat": "mois;le=1,2",
+      "repeat_day": 5,
+      "due": "2027-01-05"
+     }
+    }
+   ]
+  ]
+ ],
+ "rules": [
+  [
+   "jour",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2026-12-26",
+   false
+  ],
+  [
+   "jour",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-01",
+   false
+  ],
+  [
+   "jour",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-26",
+   false
+  ],
+  [
+   "jour",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2026-12-29",
+   false
+  ],
+  [
+   "jour;n=3",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2026-12-27",
+   false
+  ],
+  [
+   "jour;n=3",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-03",
+   false
+  ],
+  [
+   "jour;n=3",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-27",
+   false
+  ],
+  [
+   "jour;n=3",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2026-12-31",
+   false
+  ],
+  [
+   "ouvres",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2026-12-28",
+   false
+  ],
+  [
+   "ouvres",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-01",
+   false
+  ],
+  [
+   "ouvres",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-28",
+   false
+  ],
+  [
+   "ouvres",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2026-12-29",
+   false
+  ],
+  [
+   "jours:1,4",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2026-12-28",
+   false
+  ],
+  [
+   "jours:1,4",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-04",
+   false
+  ],
+  [
+   "jours:1,4",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-28",
+   false
+  ],
+  [
+   "jours:1,4",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2026-12-31",
+   false
+  ],
+  [
+   "semaine",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2026-12-31",
+   false
+  ],
+  [
+   "semaine",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-07",
+   false
+  ],
+  [
+   "semaine",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-31",
+   false
+  ],
+  [
+   "semaine",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2027-01-04",
+   false
+  ],
+  [
+   "semaine;n=2",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2027-01-07",
+   false
+  ],
+  [
+   "semaine;n=2",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-14",
+   false
+  ],
+  [
+   "semaine;n=2",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-31",
+   false
+  ],
+  [
+   "semaine;n=2",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2027-01-11",
+   false
+  ],
+  [
+   "semaine;n=2;jours=1,4",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2027-01-04",
+   false
+  ],
+  [
+   "semaine;n=2;jours=1,4",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-11",
+   false
+  ],
+  [
+   "semaine;n=2;jours=1,4",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-28",
+   false
+  ],
+  [
+   "semaine;n=2;jours=1,4",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2026-12-31",
+   false
+  ],
+  [
+   "semaine;jours=3;fin=2027-01-10",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2026-12-30",
+   false
+  ],
+  [
+   "semaine;jours=3;fin=2027-01-10",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-06",
+   false
+  ],
+  [
+   "semaine;jours=3;fin=2027-01-10",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-30",
+   false
+  ],
+  [
+   "semaine;jours=3;fin=2027-01-10",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2026-12-30",
+   false
+  ],
+  [
+   "mois",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2027-01-24",
+   false
+  ],
+  [
+   "mois",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-31",
+   false
+  ],
+  [
+   "mois",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-29",
+   false
+  ],
+  [
+   "mois",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2027-01-30",
+   false
+  ],
+  [
+   "mois;n=2",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2027-02-24",
+   false
+  ],
+  [
+   "mois;n=2",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-02-28",
+   false
+  ],
+  [
+   "mois;n=2",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-29",
+   false
+  ],
+  [
+   "mois;n=2",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2027-02-28",
+   false
+  ],
+  [
+   "mois;le=1,1",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2027-01-04",
+   false
+  ],
+  [
+   "mois;le=1,1",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-04",
+   false
+  ],
+  [
+   "mois;le=1,1",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2027-01-04",
+   false
+  ],
+  [
+   "mois;le=1,1",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2027-01-04",
+   false
+  ],
+  [
+   "mois;le=4,3;n=2",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2027-02-24",
+   false
+  ],
+  [
+   "mois;le=4,3;n=2",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-02-24",
+   false
+  ],
+  [
+   "mois;le=4,3;n=2",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2027-02-24",
+   false
+  ],
+  [
+   "mois;le=4,3;n=2",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2027-02-24",
+   false
+  ],
+  [
+   "mois;le=-1,5",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2027-01-29",
+   false
+  ],
+  [
+   "mois;le=-1,5",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-29",
+   false
+  ],
+  [
+   "mois;le=-1,5",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2027-01-29",
+   false
+  ],
+  [
+   "mois;le=-1,5",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2027-01-29",
+   false
+  ],
+  [
+   "an",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2027-12-24",
+   false
+  ],
+  [
+   "an",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-12-31",
+   false
+  ],
+  [
+   "an",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2027-02-28",
+   false
+  ],
+  [
+   "an",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2027-12-30",
+   false
+  ],
+  [
+   "an;n=4",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2030-12-24",
+   false
+  ],
+  [
+   "an;n=4",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2030-12-31",
+   false
+  ],
+  [
+   "an;n=4",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2028-02-29",
+   false
+  ],
+  [
+   "an;n=4",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2030-12-30",
+   false
+  ],
+  [
+   "jour;n=2;fini",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2026-12-28",
+   false
+  ],
+  [
+   "jour;n=2;fini",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2026-12-28",
+   false
+  ],
+  [
+   "jour;n=2;fini",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-28",
+   false
+  ],
+  [
+   "jour;n=2;fini",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2026-12-30",
+   false
+  ],
+  [
+   "semaine;n=3;fini",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2027-01-16",
+   false
+  ],
+  [
+   "semaine;n=3;fini",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-16",
+   false
+  ],
+  [
+   "semaine;n=3;fini",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2027-01-16",
+   false
+  ],
+  [
+   "semaine;n=3;fini",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2027-01-18",
+   false
+  ],
+  [
+   "mois;fini",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2027-01-26",
+   false
+  ],
+  [
+   "mois;fini",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-26",
+   false
+  ],
+  [
+   "mois;fini",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2027-01-26",
+   false
+  ],
+  [
+   "mois;fini",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2027-01-28",
+   false
+  ],
+  [
+   "an;fini",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2027-12-26",
+   false
+  ],
+  [
+   "an;fini",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-12-26",
+   false
+  ],
+  [
+   "an;fini",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2027-12-26",
+   false
+  ],
+  [
+   "an;fini",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2027-12-28",
+   false
+  ],
+  [
+   "mois;fois=1",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   null,
+   false
+  ],
+  [
+   "mois;fois=1",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   null,
+   false
+  ],
+  [
+   "mois;fois=1",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   null,
+   false
+  ],
+  [
+   "mois;fois=1",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   null,
+   false
+  ],
+  [
+   "jour;fois=2",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2026-12-26",
+   false
+  ],
+  [
+   "jour;fois=2",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-01",
+   false
+  ],
+  [
+   "jour;fois=2",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-26",
+   false
+  ],
+  [
+   "jour;fois=2",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2026-12-29",
+   false
+  ],
+  [
+   "jour;prevu=2026-12-20",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2026-12-26",
+   false
+  ],
+  [
+   "jour;prevu=2026-12-20",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-01",
+   false
+  ],
+  [
+   "jour;prevu=2026-12-20",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-26",
+   false
+  ],
+  [
+   "jour;prevu=2026-12-20",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2026-12-29",
+   false
+  ],
+  [
+   "mois;prevu=2026-10-31",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   "2026-12-31",
+   false
+  ],
+  [
+   "mois;prevu=2026-10-31",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   "2027-01-31",
+   false
+  ],
+  [
+   "mois;prevu=2026-10-31",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   "2026-12-29",
+   false
+  ],
+  [
+   "mois;prevu=2026-10-31",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   "2026-12-30",
+   false
+  ],
+  [
+   "semaine;n=0",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   null,
+   true
+  ],
+  [
+   "semaine;n=0",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   null,
+   true
+  ],
+  [
+   "semaine;n=0",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   null,
+   true
+  ],
+  [
+   "semaine;n=0",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   null,
+   true
+  ],
+  [
+   "jour;n=100",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   null,
+   true
+  ],
+  [
+   "jour;n=100",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   null,
+   true
+  ],
+  [
+   "jour;n=100",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   null,
+   true
+  ],
+  [
+   "jour;n=100",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   null,
+   true
+  ],
+  [
+   "semaine;jours=8",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   null,
+   true
+  ],
+  [
+   "semaine;jours=8",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   null,
+   true
+  ],
+  [
+   "semaine;jours=8",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   null,
+   true
+  ],
+  [
+   "semaine;jours=8",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   null,
+   true
+  ],
+  [
+   "jour;jours=1",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   null,
+   true
+  ],
+  [
+   "jour;jours=1",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   null,
+   true
+  ],
+  [
+   "jour;jours=1",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   null,
+   true
+  ],
+  [
+   "jour;jours=1",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   null,
+   true
+  ],
+  [
+   "mois;le=5,1",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   null,
+   true
+  ],
+  [
+   "mois;le=5,1",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   null,
+   true
+  ],
+  [
+   "mois;le=5,1",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   null,
+   true
+  ],
+  [
+   "mois;le=5,1",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   null,
+   true
+  ],
+  [
+   "siècle",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   null,
+   true
+  ],
+  [
+   "siècle",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   null,
+   true
+  ],
+  [
+   "siècle",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   null,
+   true
+  ],
+  [
+   "siècle",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   null,
+   true
+  ],
+  [
+   "jour;fin=2027-02-30",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   null,
+   true
+  ],
+  [
+   "jour;fin=2027-02-30",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   null,
+   true
+  ],
+  [
+   "jour;fin=2027-02-30",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   null,
+   true
+  ],
+  [
+   "jour;fin=2027-02-30",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   null,
+   true
+  ],
+  [
+   "jour;autre=1",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   null,
+   true
+  ],
+  [
+   "jour;autre=1",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   null,
+   true
+  ],
+  [
+   "jour;autre=1",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   null,
+   true
+  ],
+  [
+   "jour;autre=1",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   null,
+   true
+  ],
+  [
+   "jour;fini=1",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   null,
+   true
+  ],
+  [
+   "jour;fini=1",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   null,
+   true
+  ],
+  [
+   "jour;fini=1",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   null,
+   true
+  ],
+  [
+   "jour;fini=1",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   null,
+   true
+  ],
+  [
+   "",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   null,
+   true
+  ],
+  [
+   "",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   null,
+   true
+  ],
+  [
+   "",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   null,
+   true
+  ],
+  [
+   "",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   null,
+   true
+  ],
+  [
+   "jours:",
+   "2026-12-24",
+   "2026-12-26",
+   null,
+   null,
+   true
+  ],
+  [
+   "jours:",
+   "2026-12-31",
+   "2026-12-26",
+   31,
+   null,
+   true
+  ],
+  [
+   "jours:",
+   "2024-02-29",
+   "2026-12-26",
+   29,
+   null,
+   true
+  ],
+  [
+   "jours:",
+   "2026-12-28",
+   "2026-12-28",
+   30,
+   null,
+   true
+  ]
+ ],
+ "returnDay": [
+  [
+   "2026-12-26",
+   "jour",
+   "2026-12-27"
+  ],
+  [
+   "2026-01-31",
+   "jour",
+   "2026-02-01"
+  ],
+  [
+   "2024-12-31",
+   "jour",
+   "2025-01-01"
+  ],
+  [
+   "2026-12-26",
+   "ouvres",
+   "2026-12-28"
+  ],
+  [
+   "2026-01-31",
+   "ouvres",
+   "2026-02-02"
+  ],
+  [
+   "2024-12-31",
+   "ouvres",
+   "2025-01-01"
+  ],
+  [
+   "2026-12-26",
+   "semaine",
+   "2027-01-02"
+  ],
+  [
+   "2026-01-31",
+   "semaine",
+   "2026-02-07"
+  ],
+  [
+   "2024-12-31",
+   "semaine",
+   "2025-01-07"
+  ],
+  [
+   "2026-12-26",
+   "mois",
+   "2027-01-01"
+  ],
+  [
+   "2026-01-31",
+   "mois",
+   "2026-02-01"
+  ],
+  [
+   "2024-12-31",
+   "mois",
+   "2025-01-01"
+  ],
+  [
+   "2026-12-26",
+   "an",
+   "2027-01-01"
+  ],
+  [
+   "2026-01-31",
+   "an",
+   "2027-01-01"
+  ],
+  [
+   "2024-12-31",
+   "an",
+   "2025-01-01"
+  ],
+  [
+   "2026-12-26",
+   "jours:7",
+   "2026-12-27"
+  ],
+  [
+   "2026-01-31",
+   "jours:7",
+   "2026-02-01"
+  ],
+  [
+   "2024-12-31",
+   "jours:7",
+   "2025-01-05"
+  ],
+  [
+   "2026-12-26",
+   "jours:2,5",
+   "2026-12-29"
+  ],
+  [
+   "2026-01-31",
+   "jours:2,5",
+   "2026-02-03"
+  ],
+  [
+   "2024-12-31",
+   "jours:2,5",
+   "2025-01-03"
+  ]
+ ],
+ "nextDue": [
+  [
+   "2026-01-31",
+   "jour",
+   null,
+   "2026-12-26"
+  ],
+  [
+   "2024-02-29",
+   "jour",
+   29,
+   "2026-12-26"
+  ],
+  [
+   "2026-12-25",
+   "jour",
+   null,
+   "2026-12-26"
+  ],
+  [
+   "2027-03-05",
+   "jour",
+   31,
+   "2027-03-06"
+  ],
+  [
+   "2026-12-26",
+   "jour",
+   26,
+   "2026-12-27"
+  ],
+  [
+   "2026-01-31",
+   "ouvres",
+   null,
+   "2026-12-28"
+  ],
+  [
+   "2024-02-29",
+   "ouvres",
+   29,
+   "2026-12-28"
+  ],
+  [
+   "2026-12-25",
+   "ouvres",
+   null,
+   "2026-12-28"
+  ],
+  [
+   "2027-03-05",
+   "ouvres",
+   31,
+   "2027-03-08"
+  ],
+  [
+   "2026-12-26",
+   "ouvres",
+   26,
+   "2026-12-28"
+  ],
+  [
+   "2026-01-31",
+   "semaine",
+   null,
+   "2026-12-26"
+  ],
+  [
+   "2024-02-29",
+   "semaine",
+   29,
+   "2026-12-31"
+  ],
+  [
+   "2026-12-25",
+   "semaine",
+   null,
+   "2027-01-01"
+  ],
+  [
+   "2027-03-05",
+   "semaine",
+   31,
+   "2027-03-12"
+  ],
+  [
+   "2026-12-26",
+   "semaine",
+   26,
+   "2027-01-02"
+  ],
+  [
+   "2026-01-31",
+   "mois",
+   null,
+   "2026-12-31"
+  ],
+  [
+   "2024-02-29",
+   "mois",
+   29,
+   "2026-12-29"
+  ],
+  [
+   "2026-12-25",
+   "mois",
+   null,
+   "2027-01-25"
+  ],
+  [
+   "2027-03-05",
+   "mois",
+   31,
+   "2027-04-30"
+  ],
+  [
+   "2026-12-26",
+   "mois",
+   26,
+   "2027-01-26"
+  ],
+  [
+   "2026-01-31",
+   "an",
+   null,
+   "2027-01-31"
+  ],
+  [
+   "2024-02-29",
+   "an",
+   29,
+   "2027-02-28"
+  ],
+  [
+   "2026-12-25",
+   "an",
+   null,
+   "2027-12-25"
+  ],
+  [
+   "2027-03-05",
+   "an",
+   31,
+   "2028-03-31"
+  ],
+  [
+   "2026-12-26",
+   "an",
+   26,
+   "2027-12-26"
+  ],
+  [
+   "2026-01-31",
+   "jours:1,4",
+   null,
+   "2026-12-28"
+  ],
+  [
+   "2024-02-29",
+   "jours:1,4",
+   29,
+   "2026-12-28"
+  ],
+  [
+   "2026-12-25",
+   "jours:1,4",
+   null,
+   "2026-12-28"
+  ],
+  [
+   "2027-03-05",
+   "jours:1,4",
+   31,
+   "2027-03-08"
+  ],
+  [
+   "2026-12-26",
+   "jours:1,4",
+   26,
+   "2026-12-28"
+  ],
+  [
+   "2026-01-31",
+   "jours:7",
+   null,
+   "2026-12-27"
+  ],
+  [
+   "2024-02-29",
+   "jours:7",
+   29,
+   "2026-12-27"
+  ],
+  [
+   "2026-12-25",
+   "jours:7",
+   null,
+   "2026-12-27"
+  ],
+  [
+   "2027-03-05",
+   "jours:7",
+   31,
+   "2027-03-07"
+  ],
+  [
+   "2026-12-26",
+   "jours:7",
+   26,
+   "2026-12-27"
+  ],
+  [
+   "2026-01-31",
+   "jours:9",
+   null,
+   "2026-01-31"
+  ],
+  [
+   "2024-02-29",
+   "jours:9",
+   29,
+   "2024-02-29"
+  ],
+  [
+   "2026-12-25",
+   "jours:9",
+   null,
+   "2026-12-25"
+  ],
+  [
+   "2027-03-05",
+   "jours:9",
+   31,
+   "2027-03-05"
+  ],
+  [
+   "2026-12-26",
+   "jours:9",
+   26,
+   "2026-12-26"
+  ]
+ ],
+ "dayLabel": [
+  [
+   "2026-12-26",
+   "Aujourd’hui"
+  ],
+  [
+   "2026-12-27",
+   "Demain"
+  ],
+  [
+   "2026-12-25",
+   "Hier"
+  ],
+  [
+   "2026-12-28",
+   "lun. 28 décembre"
+  ],
+  [
+   "2026-11-03",
+   "mar. 3 novembre"
+  ],
+  [
+   "2027-01-01",
+   "ven. 1 janvier 2027"
+  ],
+  [
+   "2025-08-09",
+   "sam. 9 août 2025"
+  ],
+  [
+   "2026-02-10T08:00",
+   "mar. 10 février"
+  ]
+ ],
+ "rhythm": [
+  [
+   1,
+   "toutes les minutes"
+  ],
+  [
+   2,
+   "toutes les 2 minutes"
+  ],
+  [
+   45,
+   "toutes les 45 minutes"
+  ],
+  [
+   60,
+   "toutes les heures"
+  ],
+  [
+   61,
+   "toutes les 1 heure 01"
+  ],
+  [
+   90,
+   "toutes les 1 heure 30"
+  ],
+  [
+   120,
+   "toutes les 2 heures"
+  ],
+  [
+   125,
+   "toutes les 2 heures 05"
+  ],
+  [
+   720,
+   "toutes les 12 heures"
+  ]
+ ],
+ "pins": [
+  [
+   "p1",
+   "🛒 Courses",
+   null,
+   [
+    [
+     "t2",
+     "Citrons",
+     false,
+     "task"
+    ],
+    [
+     "t1",
+     "Pain",
+     false,
+     "task"
+    ],
+    [
+     "t3",
+     "Riz",
+     true,
+     "task"
+    ]
+   ],
+   "Liste"
+  ],
+  [
+   "p2",
+   "Loyer",
+   null,
+   [
+    [
+     "s1",
+     "Ouvrir la banque",
+     false,
+     "step"
+    ],
+    [
+     "s2",
+     "Vérifier",
+     true,
+     "step"
+    ]
+   ],
+   "Tâche"
+  ],
+  [
+   "p3",
+   "",
+   null,
+   [
+    [
+     "t1",
+     "Pain",
+     false,
+     "task"
+    ]
+   ],
+   "Tâche"
+  ],
+  [
+   "p4",
+   "Curry",
+   "Oignon, ail.\nTomates.",
+   [],
+   "Notes"
+  ],
+  [
+   "p5",
+   "Clés",
+   "Sous le pot",
+   [],
+   "Notes"
+  ],
+  [
+   "p6",
+   "Tâche supprimée",
+   null,
+   [],
+   "Tâche"
+  ],
+  [
+   "p7",
+   "Tâches",
+   null,
+   [
+    [
+     "r1",
+     "Loyer",
+     false,
+     "task"
+    ],
+    [
+     "t4",
+     "Sel",
+     true,
+     "task"
+    ]
+   ],
+   "Liste"
+  ]
+ ],
+ "pinOn": [
+  [
+   {},
+   [
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7"
+   ]
+  ],
+  [
+   {
+    "usePins": {
+     "id": "usePins",
+     "value": "false"
+    }
+   },
+   []
+  ],
+  [
+   {
+    "useNotes": {
+     "id": "useNotes",
+     "value": "false"
+    }
+   },
+   [
+    "p1",
+    "p2",
+    "p3",
+    "p5",
+    "p6",
+    "p7"
+   ]
+  ]
+ ],
+ "day": [
+  {
+   "settings": {},
+   "ids": [
+    "t2",
+    "r1",
+    "t1",
+    "t4",
+    "t3"
+   ]
+  },
+  {
+   "settings": {
+    "starFirst": {
+     "id": "starFirst",
+     "value": "false"
+    }
+   },
+   "ids": [
+    "t2",
+    "t1",
+    "r1",
+    "t4",
+    "t3"
+   ]
+  }
+ ],
+ "ink": [
+  [
+   "#FFD94A",
+   "#1E1A36",
+   "#E9C648"
+  ],
+  [
+   "#FF9F43",
+   "#1E1A36",
+   "#E99242"
+  ],
+  [
+   "#FF8A73",
+   "#1E1A36",
+   "#E97F6D"
+  ],
+  [
+   "#F78FB8",
+   "#1E1A36",
+   "#E183AB"
+  ],
+  [
+   "#D6336C",
+   "#FFFFFF",
+   "#C43167"
+  ],
+  [
+   "#C9B6F5",
+   "#1E1A36",
+   "#B8A6E2"
+  ],
+  [
+   "#7A5CF0",
+   "#FFFFFF",
+   "#7155DD"
+  ],
+  [
+   "#2F6FDE",
+   "#FFFFFF",
+   "#2D67CD"
+  ],
+  [
+   "#7CC4F7",
+   "#1E1A36",
+   "#73B3E4"
+  ],
+  [
+   "#17A2A2",
+   "#1E1A36",
+   "#189497"
+  ],
+  [
+   "#3DAA6D",
+   "#1E1A36",
+   "#3A9C68"
+  ],
+  [
+   "#66728C",
+   "#FFFFFF",
+   "#5F6983"
+  ],
+  [
+   "#FFD94A",
+   "#1E1A36",
+   "#E9C648"
+  ],
+  [
+   "#FFA08B",
+   "#1E1A36",
+   "#E99383"
+  ],
+  [
+   "#93DDBB",
+   "#1E1A36",
+   "#87CAAE"
+  ],
+  [
+   "#93CCF7",
+   "#1E1A36",
+   "#87BAE4"
+  ],
+  [
+   "#C9B6F5",
+   "#1E1A36",
+   "#B8A6E2"
+  ],
+  [
+   "#000000",
+   "#FFFFFF",
+   "#030305"
+  ],
+  [
+   "#FFFFFF",
+   "#1E1A36",
+   "#E9E8EB"
+  ],
+  [
+   "#808080",
+   "#000000",
+   "#767679"
+  ],
+  [
+   "#123456",
+   "#FFFFFF",
+   "#133153"
+  ]
+ ],
+ "accents": [
+  [
+   "jaune",
+   "#FFD94A"
+  ],
+  [
+   "orange",
+   "#FF9F43"
+  ],
+  [
+   "corail",
+   "#FF8A73"
+  ],
+  [
+   "rose",
+   "#F78FB8"
+  ],
+  [
+   "framboise",
+   "#D6336C"
+  ],
+  [
+   "lilas",
+   "#C9B6F5"
+  ],
+  [
+   "violet",
+   "#7A5CF0"
+  ],
+  [
+   "bleu",
+   "#2F6FDE"
+  ],
+  [
+   "ciel",
+   "#7CC4F7"
+  ],
+  [
+   "turquoise",
+   "#17A2A2"
+  ],
+  [
+   "vert",
+   "#3DAA6D"
+  ],
+  [
+   "ardoise",
+   "#66728C"
+  ]
+ ],
+ "stamp": [
+  {
+   "table": "tasks",
+   "id": "t1",
+   "set": {
+    "title": "x",
+    "updated_at": "maintenant"
+   }
+  },
+  {
+   "table": "pins",
+   "id": "nouveau",
+   "set": {
+    "title": "x",
+    "updated_at": "maintenant",
+    "created_at": "maintenant"
+   }
+  },
+  {
+   "table": "alarms",
+   "id": "r4",
+   "set": {
+    "next": null
+   }
+  }
+ ],
+ "langues": [
+  {
+   "langue": "fr-FR",
+   "day": [
+    [
+     "2026-12-28",
+     "lun. 28 décembre",
+     "lun. 28 décembre"
+    ],
+    [
+     "2026-11-03",
+     "mar. 3 novembre",
+     "mar. 3 novembre"
+    ],
+    [
+     "2027-01-01",
+     "ven. 1 janvier 2027",
+     "ven. 1 janvier 2027"
+    ],
+    [
+     "2025-08-09",
+     "sam. 9 août 2025",
+     "sam. 9 août 2025"
+    ],
+    [
+     "2026-03-31",
+     "mar. 31 mars",
+     "mar. 31 mars"
+    ]
+   ],
+   "rhythm": [
+    [
+     1,
+     "toutes les minutes"
+    ],
+    [
+     2,
+     "toutes les 2 minutes"
+    ],
+    [
+     45,
+     "toutes les 45 minutes"
+    ],
+    [
+     60,
+     "toutes les heures"
+    ],
+    [
+     61,
+     "toutes les 1 heure 01"
+    ],
+    [
+     90,
+     "toutes les 1 heure 30"
+    ],
+    [
+     120,
+     "toutes les 2 heures"
+    ],
+    [
+     125,
+     "toutes les 2 heures 05"
+    ],
+    [
+     720,
+     "toutes les 12 heures"
+    ]
+   ],
+   "clock": [
+    [
+     "00:05",
+     "00:05"
+    ],
+    [
+     "09:00",
+     "09:00"
+    ],
+    [
+     "12:30",
+     "12:30"
+    ],
+    [
+     "18:15",
+     "18:15"
+    ]
+   ],
+   "words": [
+    [
+     "Aujourd’hui",
+     "Aujourd’hui"
+    ],
+    [
+     "Demain",
+     "Demain"
+    ],
+    [
+     "Hier",
+     "Hier"
+    ],
+    [
+     "Tâches",
+     "Tâches"
+    ],
+    [
+     "Tâche supprimée",
+     "Tâche supprimée"
+    ],
+    [
+     "Liste",
+     "Liste"
+    ],
+    [
+     "Tâche",
+     "Tâche"
+    ],
+    [
+     "Notes",
+     "Notes"
+    ],
+    [
+     "Rouvrir : ",
+     "Rouvrir : "
+    ],
+    [
+     "Terminer : ",
+     "Terminer : "
+    ],
+    [
+     "Répéter",
+     "Répéter"
+    ],
+    [
+     "Arrêter",
+     "Arrêter"
+    ],
+    [
+     "Ma journée",
+     "Ma journée"
+    ],
+    [
+     "Pense-bête",
+     "Pense-bête"
+    ]
+   ]
+  },
+  {
+   "langue": "en-US",
+   "day": [
+    [
+     "2026-12-28",
+     "Mon, December 28",
+     "Mon, December 28"
+    ],
+    [
+     "2026-11-03",
+     "Tue, November 3",
+     "Tue, November 3"
+    ],
+    [
+     "2027-01-01",
+     "Fri, January 1, 2027",
+     "Fri, January 1, 2027"
+    ],
+    [
+     "2025-08-09",
+     "Sat, August 9, 2025",
+     "Sat, August 9, 2025"
+    ],
+    [
+     "2026-03-31",
+     "Tue, March 31",
+     "Tue, March 31"
+    ]
+   ],
+   "rhythm": [
+    [
+     1,
+     "every minute"
+    ],
+    [
+     2,
+     "every 2 minutes"
+    ],
+    [
+     45,
+     "every 45 minutes"
+    ],
+    [
+     60,
+     "every hour"
+    ],
+    [
+     61,
+     "every 1 hour 1 min"
+    ],
+    [
+     90,
+     "every 1 hour 30 min"
+    ],
+    [
+     120,
+     "every 2 hours"
+    ],
+    [
+     125,
+     "every 2 hours 5 min"
+    ],
+    [
+     720,
+     "every 12 hours"
+    ]
+   ],
+   "clock": [
+    [
+     "00:05",
+     "12:05 AM"
+    ],
+    [
+     "09:00",
+     "9:00 AM"
+    ],
+    [
+     "12:30",
+     "12:30 PM"
+    ],
+    [
+     "18:15",
+     "6:15 PM"
+    ]
+   ],
+   "words": [
+    [
+     "Aujourd’hui",
+     "Today"
+    ],
+    [
+     "Demain",
+     "Tomorrow"
+    ],
+    [
+     "Hier",
+     "Yesterday"
+    ],
+    [
+     "Tâches",
+     "Tasks"
+    ],
+    [
+     "Tâche supprimée",
+     "Task deleted"
+    ],
+    [
+     "Liste",
+     "List"
+    ],
+    [
+     "Tâche",
+     "Task"
+    ],
+    [
+     "Notes",
+     "Notes"
+    ],
+    [
+     "Rouvrir : ",
+     "Reopen: "
+    ],
+    [
+     "Terminer : ",
+     "Complete: "
+    ],
+    [
+     "Répéter",
+     "Repeat"
+    ],
+    [
+     "Arrêter",
+     "Stop"
+    ],
+    [
+     "Ma journée",
+     "My Day"
+    ],
+    [
+     "Pense-bête",
+     "Sticky note"
+    ]
+   ]
+  },
+  {
+   "langue": "en-GB",
+   "day": [
+    [
+     "2026-12-28",
+     "Mon 28 December",
+     "Mon 28 December"
+    ],
+    [
+     "2026-11-03",
+     "Tue 3 November",
+     "Tue 3 November"
+    ],
+    [
+     "2027-01-01",
+     "Fri, 1 January 2027",
+     "Fri, 1 January 2027"
+    ],
+    [
+     "2025-08-09",
+     "Sat, 9 August 2025",
+     "Sat, 9 August 2025"
+    ],
+    [
+     "2026-03-31",
+     "Tue 31 March",
+     "Tue 31 March"
+    ]
+   ],
+   "rhythm": [
+    [
+     1,
+     "every minute"
+    ],
+    [
+     2,
+     "every 2 minutes"
+    ],
+    [
+     45,
+     "every 45 minutes"
+    ],
+    [
+     60,
+     "every hour"
+    ],
+    [
+     61,
+     "every 1 hour 1 min"
+    ],
+    [
+     90,
+     "every 1 hour 30 min"
+    ],
+    [
+     120,
+     "every 2 hours"
+    ],
+    [
+     125,
+     "every 2 hours 5 min"
+    ],
+    [
+     720,
+     "every 12 hours"
+    ]
+   ],
+   "clock": [
+    [
+     "00:05",
+     "00:05"
+    ],
+    [
+     "09:00",
+     "09:00"
+    ],
+    [
+     "12:30",
+     "12:30"
+    ],
+    [
+     "18:15",
+     "18:15"
+    ]
+   ],
+   "words": [
+    [
+     "Aujourd’hui",
+     "Today"
+    ],
+    [
+     "Demain",
+     "Tomorrow"
+    ],
+    [
+     "Hier",
+     "Yesterday"
+    ],
+    [
+     "Tâches",
+     "Tasks"
+    ],
+    [
+     "Tâche supprimée",
+     "Task deleted"
+    ],
+    [
+     "Liste",
+     "List"
+    ],
+    [
+     "Tâche",
+     "Task"
+    ],
+    [
+     "Notes",
+     "Notes"
+    ],
+    [
+     "Rouvrir : ",
+     "Reopen: "
+    ],
+    [
+     "Terminer : ",
+     "Complete: "
+    ],
+    [
+     "Répéter",
+     "Repeat"
+    ],
+    [
+     "Arrêter",
+     "Stop"
+    ],
+    [
+     "Ma journée",
+     "My Day"
+    ],
+    [
+     "Pense-bête",
+     "Sticky note"
+    ]
+   ]
+  },
+  {
+   "langue": "es-MX",
+   "day": [
+    [
+     "2026-12-28",
+     "lun, 28 de diciembre",
+     "lun, 28 de diciembre"
+    ],
+    [
+     "2026-11-03",
+     "mar, 3 de noviembre",
+     "mar, 3 de noviembre"
+    ],
+    [
+     "2027-01-01",
+     "vie, 1 de enero de 2027",
+     "vie, 1 de enero de 2027"
+    ],
+    [
+     "2025-08-09",
+     "sáb, 9 de agosto de 2025",
+     "sáb, 9 de agosto de 2025"
+    ],
+    [
+     "2026-03-31",
+     "mar, 31 de marzo",
+     "mar, 31 de marzo"
+    ]
+   ],
+   "rhythm": [
+    [
+     1,
+     "cada minuto"
+    ],
+    [
+     2,
+     "cada 2 minutos"
+    ],
+    [
+     45,
+     "cada 45 minutos"
+    ],
+    [
+     60,
+     "cada hora"
+    ],
+    [
+     61,
+     "cada 1 hora 1 min"
+    ],
+    [
+     90,
+     "cada 1 hora 30 min"
+    ],
+    [
+     120,
+     "cada 2 horas"
+    ],
+    [
+     125,
+     "cada 2 horas 5 min"
+    ],
+    [
+     720,
+     "cada 12 horas"
+    ]
+   ],
+   "clock": [
+    [
+     "00:05",
+     "00:05"
+    ],
+    [
+     "09:00",
+     "09:00"
+    ],
+    [
+     "12:30",
+     "12:30"
+    ],
+    [
+     "18:15",
+     "18:15"
+    ]
+   ],
+   "words": [
+    [
+     "Aujourd’hui",
+     "Hoy"
+    ],
+    [
+     "Demain",
+     "Mañana"
+    ],
+    [
+     "Hier",
+     "Ayer"
+    ],
+    [
+     "Tâches",
+     "Tareas"
+    ],
+    [
+     "Tâche supprimée",
+     "Tarea eliminada"
+    ],
+    [
+     "Liste",
+     "Lista"
+    ],
+    [
+     "Tâche",
+     "Tarea"
+    ],
+    [
+     "Notes",
+     "Notas"
+    ],
+    [
+     "Rouvrir : ",
+     "Reabrir: "
+    ],
+    [
+     "Terminer : ",
+     "Completar: "
+    ],
+    [
+     "Répéter",
+     "Repetir"
+    ],
+    [
+     "Arrêter",
+     "Detener"
+    ],
+    [
+     "Ma journée",
+     "Mi día"
+    ],
+    [
+     "Pense-bête",
+     "Nota adhesiva"
+    ]
+   ]
+  }
+ ]
+}

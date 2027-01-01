@@ -1,0 +1,36 @@
+appId: com.todomana.app
+productName: Todo Mana
+copyright: © Kasup.nc, licence GNU AGPL 3 ou suivante
+directories: { output: sortie, buildResources: installateur }
+files: [dist/**, package.json, '!dist/LICENCES.txt', '!dist/notes-publiques.md']
+extraFiles: [{ from: dist/LICENCES.txt, to: LICENCES.txt }]
+electronLanguages: [fr, en-US, en-GB, es, es-419]
+npmRebuild: false
+asarUnpack: [dist/natif/**]
+# Adresse publique des mises à jour. Avec « null », l'application n'en cherche pas.
+publish: { provider: github, owner: KasupNC, repo: todo-mana-download }
+releaseInfo: { releaseNotesFile: NOTES-DE-VERSION.md }
+compression: normal
+afterPack: scripts/alleger.cjs
+win:
+  icon: images/logo.ico
+  target: [{ target: nsis, arch: [x64] }]
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  # La première sert quand Windows est dans une autre langue.
+  installerLanguages: [en_US, fr_FR, es_ES]
+  language: "1036"
+  installerIcon: images/logo.ico
+  uninstallerIcon: images/logo.ico
+  installerSidebar: images/installateur.bmp
+  uninstallerSidebar: images/installateur.bmp
+  uninstallDisplayName: Todo Mana
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Todo Mana
+  deleteAppDataOnUninstall: false
+  include: installateur/installateur.nsh
+  artifactName: Todo-Mana-Installation-${version}.${ext}

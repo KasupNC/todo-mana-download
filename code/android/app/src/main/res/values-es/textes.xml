@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Noms dans la liste des widgets d'Android, et textes des aperçus. Android les lit dans la langue du téléphone. Les autres textes sont dans le code, avec « dit ». -->
+    <string name="widget_pense_bete_nom">Nota adhesiva</string>
+    <string name="widget_journee_nom">Mi día</string>
+    <string name="widget_pense_bete_aide">Una nota adhesiva, una lista o una nota en la pantalla de inicio.</string>
+    <string name="widget_journee">Mi día</string>
+    <string name="widget_journee_aide">Tus tareas del día, para marcarlas desde la pantalla de inicio.</string>
+    <string name="apercu_journee">Preparar la reunión\nLlamar al taller\nRegar las plantas</string>
+    <string name="apercu_pense_bete">Compras\n– Pan\n– Tomates\n– Café</string>
+</resources>

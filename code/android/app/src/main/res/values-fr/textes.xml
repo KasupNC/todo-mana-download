@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Noms dans la liste des widgets d'Android, et textes des aperçus. Android les lit dans la langue du téléphone. Les autres textes sont dans le code, avec « dit ». -->
+    <string name="widget_pense_bete_nom">Pense-bête</string>
+    <string name="widget_journee_nom">Ma journée</string>
+    <string name="widget_pense_bete_aide">Un pense-bête, une liste ou une note sur l’écran d’accueil.</string>
+    <string name="widget_journee">Ma journée</string>
+    <string name="widget_journee_aide">Vos tâches du jour, à cocher depuis l’écran d’accueil.</string>
+    <string name="apercu_journee">Préparer la réunion\nAppeler le garage\nArroser les plantes</string>
+    <string name="apercu_pense_bete">Courses\n– Pain\n– Tomates\n– Café</string>
+</resources>

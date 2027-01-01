@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>Vérification avant l’envoi</title>
+<style>
+  body { box-sizing: border-box; min-height: 100vh; margin: 0; padding: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: #fff; color: #1f2430; font: 15px/1.5 "Segoe UI", system-ui, sans-serif; text-align: center; }
+  h1 { margin: 0; font-size: 18px; } p { margin: 0; max-width: 40ch; } #w { min-height: 65px; } #s { opacity: .75; font-size: 13px; }
+  @media (prefers-color-scheme: dark) { body { background: #20232b; color: #eceef3; } }
+</style>
+</head>
+<body>
+<h1>Vérification avant l’envoi</h1>
+<p id="t">Cloudflare vérifie que le message vient bien d’une personne.</p>
+<div id="w"></div>
+<p id="s">Vous pouvez fermer cette fenêtre : votre message reste gardé dans Todo Mana.</p>
+<script>
+  // Cette page sert seulement à l'application Todo Mana, qui l'ouvre avec sa clé publique et sa langue : ?cle=…&langue=es Elle lit la réponse à la fin de l'adresse :
+  // #jeton=… (réussi), #personne (il faut cocher la case), #erreur=… (code de Cloudflare). Rien n'est enregistré ici.
+  // Sans langue, c'est le français : les versions jusqu'à la 0.4.7 n'existent que dans cette langue.
+  (function () {
+    var TEXTS = {
+      fr: { title: 'Vérification avant l’envoi', start: 'Cloudflare vérifie que le message vient bien d’une personne.', close: 'Vous pouvez fermer cette fenêtre : votre message reste gardé dans Todo Mana.', alone: 'Cette page sert à l’application Todo Mana, quand vous écrivez au support technique.', good: 'C’est bon, votre message part.', box: 'Cochez la case pour envoyer votre message.', device: 'La vérification ne fonctionne pas sur cet appareil.', again: 'La vérification n’a pas abouti. Elle recommence toute seule.', none: 'La vérification ne répond pas. Votre message partira plus tard.' },
+      en: { title: 'Check before sending', start: 'Cloudflare checks that the message really comes from a person.', close: 'You can close this window: your message stays saved in Todo Mana.', alone: 'This page is used by the Todo Mana app when you write to technical support.', good: 'All good, your message is being sent.', box: 'Check the box to send your message.', device: 'The check does not work on this device.', again: 'The check did not complete. It starts again by itself.', none: 'The check is not responding. Your message will be sent later.' },
+      es: { title: 'Comprobación antes del envío', start: 'Cloudflare comprueba que el mensaje viene de una persona.', close: 'Puedes cerrar esta ventana: tu mensaje sigue guardado en Todo Mana.', alone: 'Esta página la usa la aplicación Todo Mana cuando escribes al soporte técnico.', good: 'Todo bien, tu mensaje se está enviando.', box: 'Marca la casilla para enviar tu mensaje.', device: 'La comprobación no funciona en este dispositivo.', again: 'La comprobación no se ha completado. Vuelve a empezar sola.', none: 'La comprobación no responde. Tu mensaje se enviará más tarde.' }
+    };
+    // ?pour=compte : création d'un compte ou code pour un nouveau mot de passe, pas un message.
+    var ACCOUNT = {
+      fr: { title: 'Vérification', start: 'Un captcha de Cloudflare vérifie que vous n’êtes pas un robot.', close: 'Vous pouvez fermer cette fenêtre pour renoncer : rien n’est créé.', good: 'C’est bon, vous pouvez continuer dans Todo Mana.', box: 'Cochez la case pour continuer.', none: 'La vérification ne répond pas. Réessayez plus tard.' },
+      en: { title: 'Check', start: 'A Cloudflare captcha checks that you are not a robot.', close: 'You can close this window to cancel: nothing is created.', good: 'All good, you can continue in Todo Mana.', box: 'Check the box to continue.', none: 'The check is not responding. Try again later.' },
+      es: { title: 'Comprobación', start: 'Un captcha de Cloudflare comprueba que no eres un robot.', close: 'Puedes cerrar esta ventana para cancelar: no se crea nada.', good: 'Todo bien, puedes continuar en Todo Mana.', box: 'Marca la casilla para continuar.', none: 'La comprobación no responde. Inténtalo más tarde.' }
+    };
+    var ask = new URLSearchParams(location.search), lang = ask.get('langue'); if (!TEXTS.hasOwnProperty(lang)) lang = 'fr';
+    var say = TEXTS[lang]; if (ask.get('pour') === 'compte') for (var k in ACCOUNT[lang]) say[k] = ACCOUNT[lang][k];
+    var key = ask.get('cle') || '', text = document.getElementById('t'), end = document.getElementById('s');
+    document.documentElement.lang = lang; document.title = document.querySelector('h1').textContent = say.title; text.textContent = say.start; end.textContent = say.close;
+    function tell(what) { location.replace('#' + what); }
+    if (!/^[\w-]{10,100}$/.test(key)) { text.textContent = say.alone; end.textContent = ''; return; }
+    window.ready = function () {
+      turnstile.render('#w', {
+        sitekey: key, action: 'support', language: lang, theme: 'auto',
+        callback: function (token) { text.textContent = say.good; tell('jeton=' + encodeURIComponent(token)); },
+        'before-interactive-callback': function () { text.textContent = say.box; tell('personne'); },
+        'unsupported-callback': function () { text.textContent = say.device; tell('erreur=appareil'); },
+        'error-callback': function (code) { text.textContent = say.again; tell('erreur=' + encodeURIComponent(code)); return true; }
+      });
+    };
+    var s = document.createElement('script'); s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=ready';
+    s.onerror = function () { text.textContent = say.none; tell('erreur=script'); };
+    document.head.appendChild(s);
+  })();
+</script>
+</body>
+</html>

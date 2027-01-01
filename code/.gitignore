@@ -1,0 +1,19 @@
+node_modules/
+dist/
+sortie/
+cloud/node_modules
+cloud/supabase/.temp/
+cloud/supabase/.branches/
+
+# Fabriqué par Deno pendant les essais du serveur
+/deno.lock
+dist-android/
+
+# Jamais de clé ni de mot de passe ici
+.env
+.env.*
+signature.properties
+*.jks
+*.keystore
+*.p12
+*.apk
